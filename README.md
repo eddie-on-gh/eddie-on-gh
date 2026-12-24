@@ -1,4 +1,4 @@
-<img src="banner.png" alt="Eddie Jones, Staff Software Engineer: mapping infrastructure, AI tooling, Pittsburgh. A route runs from Uber ATG to Argo AI to Latitude AI." width="100%">
+<img src="https://raw.githubusercontent.com/eddie-on-gh/eddie-on-gh/main/banner.png" alt="Eddie Jones, Staff Software Engineer: mapping infrastructure, AI tooling, Pittsburgh. A route runs from Uber ATG to Argo AI to Latitude AI." width="100%">
 
 I'm Eddie Jones, a staff software engineer at Latitude AI in Pittsburgh. I work on mapping infrastructure, and I also bring LLM tooling to our developers.
 
