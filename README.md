@@ -1,3 +1,5 @@
+<img src="banner.png" alt="Eddie Jones, Staff Software Engineer: mapping infrastructure, AI tooling, Pittsburgh. A route runs from Uber ATG to Argo AI to Latitude AI." width="100%">
+
 I'm Eddie Jones, a staff software engineer at Latitude AI in Pittsburgh. I work on mapping infrastructure, and I also bring LLM tooling to our developers.
 
 Most of my career has been maps for self-driving cars. At Uber ATG I ran the release cycle for the mapping software. At Argo AI I built the infrastructure for HD maps and labeling.
